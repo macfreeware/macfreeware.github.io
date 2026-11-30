@@ -187,8 +187,8 @@ APPS = [
         "category": "UtilitiesApplication",
         "tagline": {"en": "Windows Explorer-style file manager", "tr": "Windows Gezgini tarzı dosya yöneticisi"},
         "summary": {
-            "en": "MacExplorer is a free, open-source, Windows Explorer-style file manager for macOS: tabs, dual pane, real Cut and Paste, a preview pane, and SFTP and FTP right in the window.",
-            "tr": "MacExplorer, macOS için ücretsiz ve açık kaynak, Windows Gezgini tarzı bir dosya yöneticisidir: sekmeler, çift panel, gerçek Kes ve Yapıştır, önizleme bölmesi ve pencerenin içinde SFTP ile FTP.",
+            "en": "MacExplorer is a free, open-source, Windows Explorer-style file manager for macOS: tabs, dual pane, real Cut and Paste, a preview pane, SFTP and FTP right in the window, and Android phones over USB.",
+            "tr": "MacExplorer, macOS için ücretsiz ve açık kaynak, Windows Gezgini tarzı bir dosya yöneticisidir: sekmeler, çift panel, gerçek Kes ve Yapıştır, önizleme bölmesi, pencerenin içinde SFTP ile FTP ve USB ile bağlı Android telefonlar.",
         },
         "features": {
             "en": [
@@ -199,6 +199,7 @@ APPS = [
                 "Icon, List and Details views with thumbnails, a preview pane (Alt+P) and Quick Look",
                 "Search that also looks through subfolders in the background",
                 "SFTP, FTP, FTPES and FTPS in the pane; SMB, WebDAV, AFP and NFS mounted as disks",
+                "Android phones over USB: copy both ways, delete, rename and thumbnails; just choose File transfer on the phone, no Android File Transfer needed",
                 "Browse ZIP, RAR, 7Z and TAR archives like folders; mount ISO and DMG images and create new ones",
                 "Windows keyboard behaviour by default, Mac behaviour optional; function key bar",
                 "Works with the free MacNote++ editor: F4 edits files in it and F3 can open them read-only",
@@ -212,6 +213,7 @@ APPS = [
                 "Küçük resimli Simge, Liste ve Ayrıntılar görünümleri, önizleme bölmesi (Alt+P) ve Hızlı Bakış",
                 "Alt klasörleri de arka planda tarayan arama",
                 "Panelde SFTP, FTP, FTPES ve FTPS; disk olarak bağlanan SMB, WebDAV, AFP ve NFS",
+                "USB ile Android telefon: iki yönlü kopyalama, silme, yeniden adlandırma ve küçük resimler; telefonda Dosya aktarımı'nı seçmek yeterli, Android File Transfer gerekmez",
                 "ZIP, RAR, 7Z ve TAR arşivlerinde klasör gibi gezinme; ISO ve DMG bağlama ve oluşturma",
                 "Varsayılan olarak Windows klavye davranışı, isteğe bağlı Mac davranışı; işlev tuşu çubuğu",
                 "Ücretsiz MacNote++ düzenleyiciyle çalışır: F4 dosyaları onunla düzenler, F3 salt okunur açabilir",

@@ -355,6 +355,10 @@ No, it runs next to Finder. macOS does not reliably allow another app to become 
 
 Yes. SFTP, FTP, FTPES and FTPS open in the pane, and SMB, WebDAV, AFP and NFS are mounted as disks. Connect with ⌘K.
 
+### Can I access files on an Android phone from a Mac?
+
+Yes. Connect the phone over USB and choose **File transfer** in the phone's USB notification; the phone appears in the sidebar and you can copy files both ways, delete and rename them. No Android File Transfer or other app is needed. If USB debugging is on and `adb` is installed, MacExplorer uses ADB, which is faster and keeps file dates.
+
 ### Where are my passwords stored?
 
 Only in the macOS Keychain, and only if you choose to save them.
@@ -395,6 +399,10 @@ Hayır, Finder'ın yanında çalışır. macOS başka bir uygulamanın varsayıl
 ### SFTP ve FTP sunucularına bağlanabilir mi?
 
 Evet. SFTP, FTP, FTPES ve FTPS panelde açılır; SMB, WebDAV, AFP ve NFS disk olarak bağlanır. ⌘K ile bağlanın.
+
+### Mac'ten Android telefondaki dosyalara erişebilir miyim?
+
+Evet. Telefonu USB ile takın ve telefondaki USB bildiriminden **Dosya aktarımı**nı seçin; telefon kenar çubuğunda görünür ve dosyaları iki yönlü kopyalayabilir, silebilir, yeniden adlandırabilirsiniz. Android File Transfer ya da başka bir uygulama gerekmez. USB hata ayıklama açıksa ve `adb` kuruluysa MacExplorer ADB kullanır; daha hızlıdır ve dosya tarihleri korunur.
 
 ### Parolalarım nerede saklanıyor?
 
