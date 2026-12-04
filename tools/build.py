@@ -242,7 +242,8 @@ APPS = [
         "features": {
             "en": [
                 "Tabs you can drag to reorder, pin and lock as read-only",
-                "Syntax highlighting for 21 languages, detected from the file name and content",
+                "Syntax highlighting for 22 languages, detected from the file name and content",
+                "G-code for 3D printers and CNC machines, with layers and tool changes in the function list",
                 "Multiple cursors, each with its own selection, and rectangular selection",
                 "Column editor for inserting text and number sequences",
                 "Find, replace and mark with regular expressions, in a document, all open tabs or a folder",
@@ -256,7 +257,8 @@ APPS = [
             ],
             "tr": [
                 "Sürükleyerek sıralanan, sabitlenebilen ve salt okunur kilitlenebilen sekmeler",
-                "Dosya adı ve içeriğinden algılanan 21 dil için sözdizimi renklendirme",
+                "Dosya adı ve içeriğinden algılanan 22 dil için sözdizimi renklendirme",
+                "3D yazıcı ve CNC tezgâhları için G-code; katmanlar ve takım değişimleri fonksiyon listesinde",
                 "Her biri kendi seçimine sahip çoklu imleçler ve dikdörtgen seçim",
                 "Metin ve sayı dizisi eklemek için sütun düzenleyici",
                 "Belgede, tüm açık sekmelerde ya da klasörde düzenli ifadeyle bulma, değiştirme ve işaretleme",
