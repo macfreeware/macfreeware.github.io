@@ -489,4 +489,80 @@ MacNote++ Apple tarafından onaylanmamıştır; bunun için ücretli geliştiric
 """,
         },
     },
+    "MacPdf": {
+        "en": {
+            "lead": ("  A free, open-source, native <b>PDF reader and markup tool</b> for macOS.<br>", "  A free, open-source, native <b>PDF reader and markup tool</b> for macOS.<br>"),
+            "alt": "A free alternative to <b>PDF Expert</b>, <b>Skim</b> and <b>Adobe Acrobat Reader</b> for reading and marking up PDFs on the Mac.",
+            "faq": """## FAQ
+
+### Is MacPdf free?
+
+Yes. MacPdf is free and open source under the GPL-3.0-or-later license, with no ads, no accounts and no in-app purchases.
+
+### Does it change my PDF files?
+
+Only when you save. Highlights, notes and text boxes are written into the PDF when you press ⌘S, and every change can be undone before that. Night and sepia modes only change how the pages look on screen.
+
+### Does it send my files anywhere?
+
+No. The only network request is the update check, which reads the latest release information from gitlab.com at most once a day. You can turn it off in Settings.
+
+### Can I read two PDFs side by side?
+
+Yes. The dual view (⌥⌘S) splits the window into two panes, each with its own tabs, so you can compare two PDFs or two places in the same PDF.
+
+### Can I save some pages as a separate PDF?
+
+Yes. Enter pages such as `1-5, 8 10` or `12-` (to the end), and MacPdf saves them as a new PDF. You can also append another PDF to the end of a document.
+
+### Which Macs does it run on?
+
+macOS 14 Sonoma or later, on Apple Silicon and Intel Macs.
+
+### Why does macOS block it the first time?
+
+MacPdf is not notarized by Apple, which needs a paid developer account. Allow it once in **System Settings ▸ Privacy & Security ▸ Open Anyway**; see [Download and install](#download-and-install).
+
+<sub>PDF Expert, Skim and Adobe Acrobat Reader are named only for comparison; MacPdf is not affiliated with them or with Apple.</sub>
+
+""",
+        },
+        "tr": {
+            "lead": ("  macOS için ücretsiz, açık kaynak ve yerel bir <b>PDF okuyucu ve işaretleme aracı</b>.<br>", "  macOS için ücretsiz, açık kaynak ve yerel bir <b>PDF okuyucu ve işaretleme aracı</b>.<br>"),
+            "alt": "Mac'te PDF okumak ve işaretlemek için <b>PDF Expert</b>, <b>Skim</b> ve <b>Adobe Acrobat Reader</b>'a ücretsiz bir alternatif.",
+            "faq": """## Sık sorulan sorular
+
+### MacPdf ücretsiz mi?
+
+Evet. MacPdf, GPL-3.0-or-later lisansıyla ücretsiz ve açık kaynaktır; reklam, hesap ya da uygulama içi satın alma yoktur.
+
+### PDF dosyalarımı değiştiriyor mu?
+
+Yalnızca kaydettiğinizde. Vurgulamalar, notlar ve metin kutuları ⌘S'ye bastığınızda PDF'e yazılır; o ana kadar her değişiklik geri alınabilir. Gece ve sepya modları yalnızca sayfaların ekrandaki görünümünü değiştirir.
+
+### Dosyalarımı bir yere gönderiyor mu?
+
+Hayır. Tek ağ isteği güncelleme denetimidir; günde en fazla bir kez gitlab.com'dan son sürüm bilgisini okur. Ayarlar'dan kapatabilirsiniz.
+
+### İki PDF'i yan yana okuyabilir miyim?
+
+Evet. İkili görünüm (⌥⌘S) pencereyi her birinin kendi sekmeleri olan iki bölmeye ayırır; iki PDF'i ya da aynı PDF'in iki yerini karşılaştırabilirsiniz.
+
+### Bazı sayfaları ayrı bir PDF olarak kaydedebilir miyim?
+
+Evet. `1-5, 8 10` ya da `12-` (sonuna kadar) gibi sayfaları yazın, MacPdf bunları yeni bir PDF olarak kaydeder. Bir belgenin sonuna başka bir PDF de ekleyebilirsiniz.
+
+### Hangi Mac'lerde çalışır?
+
+macOS 14 Sonoma veya üstü, Apple Silicon ve Intel Mac'ler.
+
+### macOS neden ilk seferde engelliyor?
+
+MacPdf Apple tarafından onaylanmamıştır; bunun için ücretli geliştirici hesabı gerekir. **Sistem Ayarları ▸ Gizlilik ve Güvenlik ▸ Yine de Aç** ile bir kez izin verin; bkz. [İndirme ve kurulum](#indirme-ve-kurulum).
+
+<sub>PDF Expert, Skim ve Adobe Acrobat Reader yalnızca karşılaştırma için anılmıştır; MacPdf bunlarla ya da Apple ile bağlantılı değildir.</sub>
+
+""",
+        },
+    },
 }
