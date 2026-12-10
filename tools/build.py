@@ -333,6 +333,9 @@ APPS = [
     },
 ]
 
+# Turkish accusative form of each name, as in the app READMEs; the default adds "'ı".
+TR_ACC = {"MacZilla": "MacZilla'yı", "MacPdf": "MacPdf'i"}
+
 # Home page: newest first. Add new apps at the end of APPS. The first four were added together and keep their order.
 HOME_ORDER = APPS[:3:-1] + APPS[:4]
 
@@ -393,7 +396,7 @@ T = {
         "home": "Tüm uygulamalar",
         "other": "English",
         "footer": "{a} tarafından geliştirilen bağımsız projeler. Apple ile ya da bu sitede adı geçen diğer uygulamalarla bağlantılı değildir; bu adlar sahiplerine aittir.",
-        "dl_label": "{name}'ı macOS için indir ({f})",
+        "dl_label": "{name_acc} macOS için indir ({f})",
     },
 }
 
@@ -552,7 +555,7 @@ def build_app(app, lang):
 <p class="tag">{esc(app['tagline'][lang])}</p>
 <p class="lead">{esc(app['summary'][lang])}</p>
 <p class="alt">{alt}</p>
-<p class="actions"><a class="btn" href="{app['download']}">{esc(t['dl_label'].format(name=app['name'], f=app['file']))}</a></p>
+<p class="actions"><a class="btn" href="{app['download']}">{esc(t['dl_label'].format(name=app['name'], name_acc=TR_ACC.get(app['name'], app['name'] + "'ı"), f=app['file']))}</a></p>
 <p class="meta">{esc(t['free'])} · {esc(t['req_text'].format(v=app['macos'], n=app['macos_name']))}</p>
 <p class="links"><a href="{gl_readme}">{esc(t['readme'])}</a> · <a href="{GITLAB}/{app['gl']}/-/releases">{esc(t['releases'])}</a> · <a href="{GITLAB}/{app['gl']}">{esc(t['source'])}: GitLab</a> · <a href="{GITHUB}/{app['gh']}">GitHub</a></p>
 </div>

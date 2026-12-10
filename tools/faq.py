@@ -414,7 +414,7 @@ macOS 15 Sequoia veya üstü yüklü Apple Silicon ve Intel Mac'lerde.
 
 ### macOS neden ilk seferde engelliyor?
 
-MacExplorer, ücretli geliştirici hesabı gerektiren Apple onayından (notarization) geçmemiştir. **Sistem Ayarları ▸ Gizlilik ve Güvenlik ▸ Yine de Aç** ile bir kez izin verin; ayrıntılar [İndirme ve kurulum](#indirme-ve-kurulum) bölümünde.
+MacExplorer, ücretli geliştirici hesabı gerektiren Apple onayından (notarization) geçmemiştir. **Sistem Ayarları ▸ Gizlilik ve Güvenlik ▸ Yine de Aç** ile bir kez izin verin; ayrıntılar [İndirme ve kurulum](#i̇ndirme-ve-kurulum) bölümünde.
 
 <sub>Finder, Path Finder, ForkLift, Commander One ve Windows Gezgini yalnızca karşılaştırma için anılmıştır; MacExplorer'ın bunlarla, Apple ya da Microsoft ile bir bağı yoktur.</sub>
 
@@ -482,7 +482,7 @@ macOS 14 Sonoma veya üstü, Apple Silicon ve Intel Mac'ler.
 
 ### macOS neden ilk seferde engelliyor?
 
-MacNote++ Apple tarafından onaylanmamıştır; bunun için ücretli geliştirici hesabı gerekir. **Sistem Ayarları ▸ Gizlilik ve Güvenlik ▸ Yine de Aç** ile bir kez izin verin; bkz. [İndirme ve kurulum](#indirme-ve-kurulum).
+MacNote++ Apple tarafından onaylanmamıştır; bunun için ücretli geliştirici hesabı gerekir. **Sistem Ayarları ▸ Gizlilik ve Güvenlik ▸ Yine de Aç** ile bir kez izin verin; bkz. [İndirme ve kurulum](#i̇ndirme-ve-kurulum).
 
 <sub>BBEdit, CotEditor ve Sublime Text yalnızca karşılaştırma için anılmıştır; MacNote++ bunlarla ya da Apple ile bağlantılı değildir.</sub>
 
@@ -558,7 +558,7 @@ macOS 14 Sonoma veya üstü, Apple Silicon ve Intel Mac'ler.
 
 ### macOS neden ilk seferde engelliyor?
 
-MacPdf Apple tarafından onaylanmamıştır; bunun için ücretli geliştirici hesabı gerekir. **Sistem Ayarları ▸ Gizlilik ve Güvenlik ▸ Yine de Aç** ile bir kez izin verin; bkz. [İndirme ve kurulum](#indirme-ve-kurulum).
+MacPdf Apple tarafından onaylanmamıştır; bunun için ücretli geliştirici hesabı gerekir. **Sistem Ayarları ▸ Gizlilik ve Güvenlik ▸ Yine de Aç** ile bir kez izin verin; bkz. [İndirme ve kurulum](#i̇ndirme-ve-kurulum).
 
 <sub>PDF Expert, Skim ve Adobe Acrobat Reader yalnızca karşılaştırma için anılmıştır; MacPdf bunlarla ya da Apple ile bağlantılı değildir.</sub>
 
