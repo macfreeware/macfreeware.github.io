@@ -143,6 +143,12 @@ No. MacCalendar shows the month grid and its own quick notes for each day; it do
 
 Apple Silicon and Intel Macs with macOS 13 Ventura or later.
 
+### How does it update, and does it connect to the internet?
+
+MacCalendar updates itself from 1.2.0 on. Once a day it asks GitLab for the latest version; that request sends nothing about you or your notes, and it is the only internet connection the app makes. If there is a new version, it asks first: **Update Now**, **Later** or **Skip This Version**. The download is checked (SHA-256, app identity, version and signature) before it replaces the app. Turn the daily check off in Settings (*Check for Updates Automatically*), or check by hand with **Check for Updates…** in About.
+
+The installer hands the app to the user who installed it, the same as dragging it to Applications; without that it could not update itself. On a Mac with several users, a copy that belongs to someone else opens the download page instead.
+
 ### Why does macOS block it the first time?
 
 MacCalendar is not notarized by Apple, which needs a paid developer account. Allow it once in **System Settings ▸ Privacy & Security ▸ Open Anyway**; see [First launch](#first-launch-allow-the-installer-once).
@@ -175,6 +181,12 @@ Hayır. MacCalendar aylık takvimi ve her gün için kendi hızlı notlarını g
 ### Hangi Mac'lerde çalışır?
 
 macOS 13 Ventura veya üstü yüklü Apple Silicon ve Intel Mac'lerde.
+
+### Nasıl güncellenir, internete bağlanır mı?
+
+MacCalendar 1.2.0'dan itibaren kendini günceller. Günde bir kez GitLab'a son sürümü sorar; bu istekle sizinle ya da notlarınızla ilgili hiçbir şey gönderilmez ve uygulamanın yaptığı tek internet bağlantısı budur. Yeni sürüm varsa önce sorar: **Şimdi Güncelle**, **Sonra** ya da **Bu Sürümü Atla**. İndirilen dosya, uygulamanın yerine geçmeden önce doğrulanır (SHA-256, uygulama kimliği, sürüm ve imza). Günlük denetimi Ayarlar'dan (*Güncellemeleri Otomatik Denetle*) kapatabilir, Hakkında'daki **Güncellemeleri Denetle…** düğmesiyle elle bakabilirsiniz.
+
+Kurulum paketi uygulamayı, Uygulamalar'a sürüklenmiş gibi kurulumu yapan kullanıcıya devreder; aksi halde uygulama kendini güncelleyemezdi. Birden çok kullanıcılı Mac'te başka kullanıcıya ait kopya, güncelleme yerine indirme sayfasını açar.
 
 ### macOS neden ilk seferde engelliyor?
 

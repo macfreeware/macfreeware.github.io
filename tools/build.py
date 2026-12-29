@@ -47,6 +47,7 @@ APPS = [
                 "Battery history chart for 1 hour, 24 hours, 7 days, 30 days or 90 days, recorded once a minute; macOS shows only 24 hours",
                 "Charging, plugged-in and screen-on time in the chart, with separate history windows and a list of charging sessions",
                 "About 0.1% CPU and 40 MB of memory with the panel closed; connects only for an optional daily update check",
+                "Updates itself from GitLab when you approve; your battery history is kept",
             ],
             "tr": [
                 "Menü çubuğunda canlı CPU, RAM ve ağ hızı; her biri ayrı açılıp kapanır, 0,5 ile 5 saniye arası yenileme",
@@ -60,6 +61,7 @@ APPS = [
                 "1 saat, 24 saat, 7 gün, 30 gün ya da 90 günlük pil geçmişi grafiği, dakikada bir kayıt; macOS yalnızca 24 saat gösterir",
                 "Grafikte şarj, prizde ve ekran açık süreleri; ayrı geçmiş pencereleri ve şarj oturumları listesi",
                 "Panel kapalıyken yaklaşık %0,1 CPU ve 40 MB bellek; yalnızca isteğe bağlı günlük güncelleme denetimi için bağlanır",
+                "Onayınızla GitLab'dan kendini günceller; pil geçmişiniz korunur",
             ],
         },
         "shots": {
@@ -88,19 +90,25 @@ APPS = [
         "features": {
             "en": [
                 "Date and time in the menu bar in several formats, with an optional second city",
-                "Dual clock with country flags, for example 🇹🇷 20:04 🇯🇵 02:04, in five layouts",
-                "Month calendar with today highlighted and a Today button",
+                "Dual clock with country flags, for example 🇹🇷 20:04 🇯🇵 02:04, in seven layouts, with city codes if you like",
+                "Your local time can stay on the right, after the second city",
+                "Month calendar that opens on today, with a Today button and month and year picker; weeks start on Monday or Sunday",
                 "Quick notes for any day, marked on the calendar",
                 "More than 400 cities and time zones, with custom labels",
                 "English, Turkish or the system language; launch at login",
+                "Almost no CPU use when idle, about 0.05%",
+                "Updates itself from GitLab when you approve",
             ],
             "tr": [
                 "Menü çubuğunda farklı biçimlerde tarih ve saat, isteğe bağlı ikinci şehir",
-                "Ülke bayraklı çift saat, örneğin 🇹🇷 20:04 🇯🇵 02:04; beş dizilim",
-                "Bugünün vurgulandığı aylık takvim ve Bugün düğmesi",
+                "Ülke bayraklı çift saat, örneğin 🇹🇷 20:04 🇯🇵 02:04; isterseniz şehir kodlarıyla, yedi dizilim",
+                "Yerel saat, ikinci şehirden sonra en sağda durabilir",
+                "Her açılışta bugünü gösteren aylık takvim, Bugün düğmesi, ay ve yıl seçimi; hafta Pazartesi ya da Pazar başlar",
                 "Her gün için takvimde işaretlenen hızlı notlar",
                 "400'den fazla şehir ve saat dilimi, özel etiketler",
                 "Türkçe, İngilizce ya da sistem dili; oturum açılışında başlatma",
+                "Boştayken neredeyse hiç CPU kullanmaz, yaklaşık %0,05",
+                "Onayınızla GitLab'dan kendini günceller",
             ],
         },
         "shots": {
