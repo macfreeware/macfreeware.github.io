@@ -211,6 +211,10 @@ Yes. Right-click files in the Finder to compress them to RAR or ZIP, or right-cl
 
 Apple Silicon and Intel Macs with macOS 15 Sequoia or later.
 
+### Does MacRAR connect to the internet?
+
+Only when needed: GitLab is asked for the latest version at most once a day (you can turn this off, and nothing about your Mac is sent), updates are downloaded from gitlab.com, and rarlab.com is used if you choose to install `rar`.
+
 ### Why does macOS block it the first time?
 
 MacRAR is not notarized by Apple, which needs a paid developer account. Allow it once in **System Settings ▸ Privacy & Security ▸ Open Anyway**; see [Installation](#installation).
@@ -243,6 +247,10 @@ Evet. Finder'da dosyalara sağ tıklayıp RAR ya da ZIP olarak sıkıştırabili
 ### Hangi Mac'lerde çalışır?
 
 macOS 15 Sequoia veya üstü yüklü Apple Silicon ve Intel Mac'lerde.
+
+### MacRAR internete bağlanır mı?
+
+Yalnızca gerektiğinde: günde en çok bir kez GitLab'a son sürüm sorulur (kapatılabilir; bu Mac hakkında bilgi gönderilmez), güncelleme gitlab.com'dan indirilir ve `rar` kurulumu istenirse rarlab.com kullanılır.
 
 ### macOS neden ilk seferde engelliyor?
 
