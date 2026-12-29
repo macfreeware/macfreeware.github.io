@@ -459,6 +459,10 @@ Yes. Files of 80 MB or more can open as a preview, and hex view reads even a 1 G
 
 Yes. Add cursors with ⌥ + click or ⌥⇧↑ / ↓, or select a rectangle with ⌥ + drag, then type.
 
+### Do I lose unsaved text when I quit?
+
+No. By default MacNote++ quits without asking, and tabs with unsaved changes come back as they were at the next launch. If you turn off **Also Restore Unsaved Tabs** in Settings, it asks whether to save each unsaved tab instead.
+
 ### Which Macs does it run on?
 
 macOS 14 Sonoma or later, on Apple Silicon and Intel Macs.
@@ -491,6 +495,10 @@ Evet. 80 MB ve üstü dosyalar önizlemeyle açılabilir; hex görünümü 1 GB'
 ### Birden fazla satırı aynı anda düzenleyebilir miyim?
 
 Evet. ⌥ + tık ya da ⌥⇧↑ / ↓ ile imleç ekleyin veya ⌥ + sürükleme ile dikdörtgen seçim yapıp yazın.
+
+### Kapatınca kaydedilmemiş metinler kaybolur mu?
+
+Hayır. MacNote++ varsayılan olarak sormadan kapanır ve kaydedilmemiş sekmeler sonraki açılışta olduğu gibi geri gelir. Ayarlar'dan **Kaydedilmemiş Sekmeleri de Geri Yükle** seçeneğini kapatırsanız kapanışta her kaydedilmemiş sekme için kaydetmek isteyip istemediğiniz sorulur.
 
 ### Hangi Mac'lerde çalışır?
 
