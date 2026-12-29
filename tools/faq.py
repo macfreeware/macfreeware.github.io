@@ -365,7 +365,11 @@ Yes. SFTP, FTP, FTPES and FTPS open in the pane, and SMB, WebDAV, AFP and NFS ar
 
 ### Can I access files on an Android phone from a Mac?
 
-Yes. Connect the phone over USB and choose **File transfer** in the phone's USB notification; the phone appears in the sidebar and you can copy files both ways, delete and rename them. No Android File Transfer or other app is needed. If USB debugging is on and `adb` is installed, MacExplorer uses ADB, which is faster and keeps file dates.
+Yes. Connect the phone over USB and choose **File transfer** in the phone's USB notification; the phone appears in the sidebar and you can copy files both ways, delete and rename them. No Android File Transfer or other app is needed. If the phone shows up but its folders are empty, accept "Allow access to phone data?" on the phone and unlock it. If USB debugging is on and `adb` is installed, MacExplorer uses ADB, which is faster and keeps file dates.
+
+### Can I open RAR, 7Z and ZIP archives?
+
+Yes. Double-click an archive to browse it like a folder and copy files out of it. Archives are read-only in MacExplorer. Password-protected and multi-part RAR archives open too when the free MacRAR is installed.
 
 ### Where are my passwords stored?
 
@@ -410,7 +414,11 @@ Evet. SFTP, FTP, FTPES ve FTPS panelde açılır; SMB, WebDAV, AFP ve NFS disk o
 
 ### Mac'ten Android telefondaki dosyalara erişebilir miyim?
 
-Evet. Telefonu USB ile takın ve telefondaki USB bildiriminden **Dosya aktarımı**nı seçin; telefon kenar çubuğunda görünür ve dosyaları iki yönlü kopyalayabilir, silebilir, yeniden adlandırabilirsiniz. Android File Transfer ya da başka bir uygulama gerekmez. USB hata ayıklama açıksa ve `adb` kuruluysa MacExplorer ADB kullanır; daha hızlıdır ve dosya tarihleri korunur.
+Evet. Telefonu USB ile takın ve telefondaki USB bildiriminden **Dosya aktarımı**nı seçin; telefon kenar çubuğunda görünür ve dosyaları iki yönlü kopyalayabilir, silebilir, yeniden adlandırabilirsiniz. Android File Transfer ya da başka bir uygulama gerekmez. Telefon görünüyor ama klasörler boşsa telefonda "Telefon verilerine erişime izin verilsin mi?" sorusunu onaylayın ve kilidini açın. USB hata ayıklama açıksa ve `adb` kuruluysa MacExplorer ADB kullanır; daha hızlıdır ve dosya tarihleri korunur.
+
+### RAR, 7Z ve ZIP arşivlerini açabilir miyim?
+
+Evet. Arşive çift tıklayıp içinde klasör gibi gezinebilir, dosyaları dışarı kopyalayabilirsiniz. Arşivler MacExplorer'da salt okunurdur. Ücretsiz MacRAR kuruluysa parolalı ve çok parçalı RAR arşivleri de açılır.
 
 ### Parolalarım nerede saklanıyor?
 
