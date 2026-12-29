@@ -525,7 +525,11 @@ Yes. MacPdf is free and open source under the GPL-3.0-or-later license, with no 
 
 ### Does it change my PDF files?
 
-Only when you save. Highlights, notes and text boxes are written into the PDF when you press ⌘S, and every change can be undone before that. Night and sepia modes only change how the pages look on screen.
+Only when you save. Highlights, notes, text boxes and deletions are written into the PDF when you press ⌘S, and every change can be undone before that. Night and sepia modes only change how the pages look on screen.
+
+### Can I delete text or pictures from a PDF?
+
+Yes. Pick text, pictures, shapes or marks with the Delete tool, or select text, and press ⌫. The content is removed from the page, not just covered. **Tools ▸ Delete Recurring Header/Footer** removes headers, footers and page numbers from many pages in one step.
 
 ### Does it send my files anywhere?
 
@@ -562,7 +566,11 @@ Evet. MacPdf, GPL-3.0-or-later lisansıyla ücretsiz ve açık kaynaktır; rekla
 
 ### PDF dosyalarımı değiştiriyor mu?
 
-Yalnızca kaydettiğinizde. Vurgulamalar, notlar ve metin kutuları ⌘S'ye bastığınızda PDF'e yazılır; o ana kadar her değişiklik geri alınabilir. Gece ve sepya modları yalnızca sayfaların ekrandaki görünümünü değiştirir.
+Yalnızca kaydettiğinizde. Vurgulamalar, notlar, metin kutuları ve silmeler ⌘S'ye bastığınızda PDF'e yazılır; o ana kadar her değişiklik geri alınabilir. Gece ve sepya modları yalnızca sayfaların ekrandaki görünümünü değiştirir.
+
+### PDF'ten yazı ya da resim silebilir miyim?
+
+Evet. Sil aracıyla yazı, resim, şekil ya da işaretleri seçin veya metni seçin ve ⌫ tuşuna basın. İçerik yalnızca örtülmez, sayfadan çıkar. **Araçlar ▸ Tekrarlanan Üst/Alt Bilgiyi Sil** üst bilgileri, alt bilgileri ve sayfa numaralarını birçok sayfadan tek adımda siler.
 
 ### Dosyalarımı bir yere gönderiyor mu?
 
