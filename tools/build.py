@@ -255,12 +255,14 @@ APPS = [
             ],
         },
         "shots": {
-            "en": [("macexplorer-main.png", "MacExplorer main window with tabs and two panes"),
+            "en": [("macexplorer-main.png", "MacExplorer main window with bookmarks, coloured tabs and two panes"),
+                   ("macexplorer-folders.png", "Folders with colours, symbols and emoji, and the Folder appearance menu"),
                    ("macexplorer-preview.png", "Preview pane showing a selected photo and its details"),
-                   ("macexplorer-archive-dark.png", "Dark appearance with a ZIP archive open as a folder")],
-            "tr": [("macexplorer-main.png", "Sekmeli ve iki panelli MacExplorer ana penceresi"),
+                   ("macexplorer-archive-dark.png", "Dark appearance with a 7Z archive open as a folder")],
+            "tr": [("macexplorer-main.png", "Yer imleri, renkli sekmeleri ve iki paneliyle MacExplorer ana penceresi"),
+                   ("macexplorer-folders.png", "Renkli, simgeli ve emojili klasörler ve Klasör görünümü menüsü"),
                    ("macexplorer-preview.png", "Seçili fotoğrafı ve bilgilerini gösteren önizleme bölmesi"),
-                   ("macexplorer-archive-dark.png", "Klasör gibi açılmış ZIP arşiviyle koyu görünüm")],
+                   ("macexplorer-archive-dark.png", "Klasör gibi açılmış 7Z arşiviyle koyu görünüm")],
         },
     },
     {
