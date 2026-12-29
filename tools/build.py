@@ -232,7 +232,7 @@ APPS = [
                 "Mount ISO and DMG images and create new ones from a folder",
                 "Windows keyboard behaviour by default, Mac behaviour optional; function key bar",
                 "Works with the free MacNote++ editor: F4 edits files in it and F3 can open them read-only",
-                "14 themes with light and dark colours; updates itself from GitLab",
+                "19 themes with light and dark colours; updates itself from GitLab",
             ],
             "tr": [
                 "Her panelde sekmeler ve çift panel (F9); sekmeler paneller ve pencereler arasında taşınır, renk alabilir",
@@ -251,7 +251,7 @@ APPS = [
                 "ISO ve DMG bağlama, klasörden yenisini oluşturma",
                 "Varsayılan olarak Windows klavye davranışı, isteğe bağlı Mac davranışı; işlev tuşu çubuğu",
                 "Ücretsiz MacNote++ düzenleyiciyle çalışır: F4 dosyaları onunla düzenler, F3 salt okunur açabilir",
-                "Açık ve koyu renkli 14 tema; GitLab'dan kendini günceller",
+                "Açık ve koyu renkli 19 tema; GitLab'dan kendini günceller",
             ],
         },
         "shots": {
