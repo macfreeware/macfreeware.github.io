@@ -378,9 +378,11 @@ APPS = [
         },
         "shots": {
             "en": [("macpdf-main.png", "MacPdf with page thumbnails, highlights, a sticky note and a text box"),
+                   ("macpdf-delete.png", "The Delete tool with the parts of a drawing picked on the page"),
                    ("macpdf-dual.png", "Dual view: two PDFs side by side, each pane with its own tabs"),
                    ("macpdf-night-dark.png", "Dark appearance with the night reading mode")],
             "tr": [("macpdf-main.png", "Sayfa küçük resimleri, vurgulamalar, yapışkan not ve metin kutusuyla MacPdf"),
+                   ("macpdf-delete.png", "Sayfadaki bir çizimin parçaları seçiliyken Sil aracı"),
                    ("macpdf-dual.png", "İkili görünüm: her bölmenin kendi sekmeleriyle yan yana iki PDF"),
                    ("macpdf-night-dark.png", "Gece okuma moduyla koyu görünüm")],
         },
